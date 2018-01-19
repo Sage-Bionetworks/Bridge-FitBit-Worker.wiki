@@ -26,12 +26,6 @@ This guide also assumes you're familiar with [FitBit's Web API](https://dev.fitb
 
 Your study is now set up to export FitBit data from your FitBit account.
 
-# Updating the FitBit Worker Locally
-
-In your FitBit Worker project, run `mvn install`. This will build and publish your changes to your local repository. Now, your Worker Platform should automatically pick up the update. If the Worker Platform is already running, you'll need to restart the Worker Platform to pick up the update.
-
-Note: Before you submit for code review, you should bump the FitBit Worker's version number in maven. This way, the maven builds don't conflict.
-
 # Testing the FitBit Worker
 
 1. Ensure the Bridge Server (and its dependencies such as Redis and MySQL) and the Worker Platform are both running.
